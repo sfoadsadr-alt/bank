@@ -1,0 +1,6 @@
+{
+  "name": "کیف پول پاسارگاد",
+  "description": "مدیریت هوشمند و محلی کیف پول و تراکنش‌های بانکی پاسارگاد با پردازش پیامک، تقویم جلالی و ویجت صفحه اصلی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
